@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.semavex/vexon",
+  "title": "Vexon by Semavex",
+  "description": "Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.",
+  "version": "1.0.0",
+  "websiteUrl": "https://semavex.ai/en/mcp",
+  "repository": {
+    "url": "https://github.com/semavex-ai/vexon-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://semavex.ai/favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.semavex.ai/mcp"
+    }
+  ]
+}
