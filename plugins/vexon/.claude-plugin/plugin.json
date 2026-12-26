@@ -1,7 +1,7 @@
 {
   "name": "vexon",
   "displayName": "Vexon: Database Analysis",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.",
   "author": {
     "name": "Technologies Semavex inc.",
@@ -37,7 +37,7 @@
     "comparisons",
     "auditable"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://semavex.ai/en/mcp",
   "supportUrl": "https://semavex.ai/en/support",
   "privacyPolicyUrl": "https://semavex.ai/en/privacy",
