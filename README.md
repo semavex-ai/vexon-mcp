@@ -1,4 +1,4 @@
-# Vexon by Semavex
+# Vexon: Database Analysis
 
 Vexon, the AI agent in Semavex, answers questions in plain language about the business data in your own databases.
 Use it from GitHub Copilot in VS Code: you get the figures back with the query that produced them.
@@ -19,6 +19,8 @@ Use it from GitHub Copilot in VS Code: you get the figures back with the query t
   definitions.
 - Ask about totals, trends, rankings and comparisons. Each answer gives the rows, the SQL that ran and a one-line
   summary of its scope, and you can ask follow-up questions.
+- Export an answer's data: you get a link to Semavex's export page, where you download every row of the answer as a
+  CSV file, not only the rows shown in the chat.
 
 ## Add it to VS Code
 
@@ -70,6 +72,6 @@ The steps for the other AI tools Vexon works with are on [semavex.ai/en/mcp](htt
 - Privacy policy: https://semavex.ai/en/privacy
 - Terms of service: https://semavex.ai/en/terms
 
-This repository describes Vexon by Semavex, the MCP server Semavex hosts at `https://mcp.semavex.ai/mcp`, published
-by Technologies Semavex inc. It holds this description and the server's record for the MCP Registry
+This repository describes Vexon's MCP server, which Semavex hosts at `https://mcp.semavex.ai/mcp`, published by
+Technologies Semavex inc. It holds this description and the server's record for the MCP Registry
 (`server.json`). The server's code is not here.
