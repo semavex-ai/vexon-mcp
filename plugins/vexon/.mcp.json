@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "semavex": {
+      "type": "http",
+      "url": "https://mcp.semavex.ai/mcp"
+    }
+  }
+}
