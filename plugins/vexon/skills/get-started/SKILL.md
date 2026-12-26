@@ -5,12 +5,19 @@ description: "Use when someone wants to start with Vexon or Semavex: connect a P
 
 # Get started with Vexon
 
-Vexon is the AI agent in Semavex. Take the person from no setup to a first answer about their own data. Use the
-tools of the `semavex` server in this order, and skip any step that is already done.
+Vexon is the AI agent in Semavex. Take the person from no setup to a first answer about their own data. Use the tools
+of Semavex's server, named `semavex` or "Vexon: Database Analysis", in this order, and skip any step that is already
+done.
 
-If those tools are not available, the person has not signed in yet. In Claude Code, ask them to run `/mcp`, choose the
-`semavex` server and select **Authenticate**. Semavex's page opens in their browser: they sign in with their work
-account, choose the workspace Claude may use and approve.
+If those tools are not available, the person has not connected Semavex yet. Tell them how, for the app they are in:
+
+- **claude.ai, the Claude desktop app or Cowork:** open this plugin's page, from
+  https://claude.ai/customize/plugins/yours, and connect Semavex under **Connectors**. On a Team or Enterprise plan,
+  an Owner adds it for the organization first.
+- **Claude Code:** run `/mcp`, choose the `semavex` server and select **Authenticate**.
+
+Semavex's page then opens in their browser: they sign in with their work account, choose the workspace Claude may use
+and approve.
 
 1. **See what is connected.** Call `list_data_sources`. If a data source's model has status `ready`, go to step 5.
 2. **Connect a database, if none is.** Ask the person for a name for it and its type (PostgreSQL, SQL Server, MySQL or
@@ -20,7 +27,8 @@ account, choose the workspace Claude may use and approve.
 3. **Build its semantic model.** Call `build_model` without `confirm`, and show the person the plan: the tables, the
    ones left out and why, and what the build will cost. Call `build_model` again with `confirm` only after the person
    agrees. A paid build also waits for their approval in Semavex: give them the approval link when the tool returns
-   one. Then follow the build with `describe_model`, about every 30 seconds.
+   one. Then follow the build with `describe_model`, about every 30 seconds. If you cannot wait in this conversation,
+   say that the build is running, and check it when the person writes again.
 4. **Answer the business questions.** Show the open questions that `describe_model` lists under
    `businessContext.questions`. Ask the person, and pass their answers, in their own words, to
    `answer_business_questions`. Never answer for them.
