@@ -1,0 +1,14 @@
+{
+  "name": "semavex",
+  "description": "Vexon, the AI agent in Semavex, for Claude Code.",
+  "owner": {
+    "name": "Technologies Semavex inc.",
+    "url": "https://semavex.ai/en"
+  },
+  "plugins": [
+    {
+      "name": "vexon",
+      "source": "./plugins/vexon"
+    }
+  ]
+}
